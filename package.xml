@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ex_assignment1_interfaces</name>
+  <version>0.0.0</version>
+  <description>Interface package for assignment 1</description>
+
+  <maintainer email="shadyrafat60@gmail.com">shady</maintainer>
+  <license>MIT</license>
+
+  <!-- Required for interface generation -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <!-- Dependencies required by the .action file -->
+  <depend>geometry_msgs</depend>
+  <depend>action_msgs</depend>
+  
+  <member_of_group>rosidl_interface_packages</member_of_group>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
