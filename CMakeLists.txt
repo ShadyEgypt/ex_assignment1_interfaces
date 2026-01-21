@@ -5,13 +5,16 @@ find_package(ament_cmake REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 find_package(geometry_msgs REQUIRED)
 
-# Generate the action interfaces
 rosidl_generate_interfaces(${PROJECT_NAME}
+  # Actions
   "action/ServoMarker.action"
   "action/DrawBox.action"
+
+  # Services
+  "srv/ScanWaypoint.srv"
+
   DEPENDENCIES geometry_msgs
 )
 
 ament_export_dependencies(rosidl_default_runtime)
-
 ament_package()

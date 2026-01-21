@@ -1,0 +1,5 @@
+string waypoint
+---
+bool success
+int32 marker_id
+string message
